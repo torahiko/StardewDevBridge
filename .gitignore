@@ -1,0 +1,36 @@
+# Build and test products
+[Bb]in/
+[Oo]bj/
+TestResults/
+*.trx
+artifacts/
+
+# Local tooling and paths
+.vs/
+.idea/
+*.user
+*.suo
+GamePath.local.props
+/AGENTS.md
+/docs/
+
+# Runtime data and secrets
+config.json
+.env
+.env.*
+*.log
+/Stardew Valley/
+/.runtime/
+/.codex/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Documentation lives in the independent local docs repository.
+*.md
+*.mdx
+*.rst
+*.txt
+*.pdf
+*.docx

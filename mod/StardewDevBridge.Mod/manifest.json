@@ -1,0 +1,10 @@
+{
+  "Name": "Stardew DevBridge",
+  "Author": "StardewDevBridge",
+  "Version": "0.1.0",
+  "Description": "Independent local SMAPI debugging and mod acceptance bridge.",
+  "UniqueID": "StardewDevBridge.Mod",
+  "EntryDll": "StardewDevBridge.Mod.dll",
+  "MinimumApiVersion": "4.5.2",
+  "UpdateKeys": []
+}
